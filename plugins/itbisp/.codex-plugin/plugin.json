@@ -1,7 +1,7 @@
 {
   "name": "itbisp",
-  "version": "0.3.0",
-  "description": "Quanto vale um imóvel em São Paulo: o preço pago nas vendas registradas no ITBI por prédio, rua e bairro, e os imóveis à venda de 330+ imobiliárias.",
+  "version": "0.4.0",
+  "description": "Brazil real estate for agents: 2.96M property transactions from city tax records (ITBI) in 6 state capitals, by building, street and district, plus homes for sale in São Paulo.",
   "author": {
     "name": "ITBI SP",
     "url": "https://itbisp.com"
@@ -13,8 +13,8 @@
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "ITBI SP",
-    "shortDescription": "Preço real de imóveis em São Paulo",
-    "longDescription": "O preço pago de verdade em cada prédio, rua e bairro de São Paulo, pelas vendas registradas no ITBI da Prefeitura (530 mil vendas desde 2019), com estimativa de quanto vale um imóvel no endereço. Também busca imóveis à venda em anúncios de 330+ imobiliárias, cada imóvel uma vez só. Grátis, sem login.",
+    "shortDescription": "Valor real dos imóveis em 6 capitais",
+    "longDescription": "O valor real dos imóveis em São Paulo, Rio de Janeiro, Belo Horizonte, Porto Alegre, Recife e Fortaleza: 2,96 milhões de transações registradas no ITBI das Prefeituras, por prédio, rua e bairro, com estimativa de quanto vale um imóvel no endereço. Em São Paulo, também busca imóveis à venda em anúncios de 330+ imobiliárias, cada imóvel uma vez só. Resumos grátis e sem login; venda a venda com chave (tool vendas, US$ 0,01 por venda, US$ 10 grátis em itbisp.com/agentes).",
     "developerName": "ITBI SP",
     "category": "Research",
     "capabilities": [
@@ -26,7 +26,7 @@
     "logoDark": "./assets/icon.svg",
     "defaultPrompt": [
       "@ITBI SP quanto vale um apê de 80 m² na Rua Fradique Coutinho, 587?",
-      "@ITBI SP quais os bairros mais caros de São Paulo?",
+      "@ITBI SP quanto vale o m² na Savassi, em Belo Horizonte?",
       "@ITBI SP 3 quartos perto do metrô em Pinheiros até 1,8 mi"
     ]
   }

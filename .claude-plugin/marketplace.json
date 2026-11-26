@@ -6,22 +6,25 @@
     "url": "https://itbisp.com"
   },
   "metadata": {
-    "description": "Preço real de imóveis em São Paulo (vendas do ITBI) e imóveis à venda, no Claude Code.",
-    "version": "0.3.0"
+    "description": "Valor real dos imóveis em 6 capitais (transações do ITBI) e imóveis à venda em São Paulo, no Claude Code.",
+    "version": "0.4.0"
   },
   "plugins": [
     {
       "name": "itbisp",
       "source": "./plugins/itbisp",
-      "description": "Quanto vale um imóvel em São Paulo: vendas registradas no ITBI por prédio, rua e bairro, e imóveis à venda de 330+ imobiliárias.",
-      "version": "0.3.0",
+      "description": "Brazil real estate for agents: 2.96M property transactions from city tax records (ITBI) in 6 state capitals, by building, street and district, plus homes for sale in São Paulo.",
+      "version": "0.4.0",
       "category": "data",
       "keywords": [
         "imóveis",
         "real-estate",
-        "são paulo",
+        "brazil",
+        "property-transactions",
         "itbi",
-        "brasil",
+        "são paulo",
+        "rio de janeiro",
+        "belo horizonte",
         "mcp"
       ],
       "homepage": "https://itbisp.com/agentes"
