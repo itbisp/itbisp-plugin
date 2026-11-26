@@ -45,7 +45,7 @@ As tools de vendas aceitam `cidade` (padrão `sao-paulo`; também `rio-de-janeir
 
 ## Venda a venda (tool `vendas`)
 
-US$ 0,01 por venda devolvida, com US$ 10 grátis ao pegar a chave em https://itbisp.com/agentes. A chave (`itbk_…`) vai no cabeçalho `Authorization: Bearer` ou `X-API-Key`; sem ela, a `vendas` não aparece na lista de tools e os resumos seguem grátis.
+US$ 0,01 por venda devolvida, com US$ 1 grátis (100 vendas) ao pegar a chave em https://itbisp.com/agentes. A chave (`itbk_…`) vai no cabeçalho `Authorization: Bearer` ou `X-API-Key`; sem ela, a `vendas` não aparece na lista de tools e os resumos seguem grátis.
 
 ```json
 {"mcpServers": {"itbisp": {"url": "https://itbisp.com/mcp", "headers": {"Authorization": "Bearer itbk_..."}}}}
@@ -55,4 +55,4 @@ Cite "dados: itbisp.com". Até 30 chamadas por minuto sem chave, 60 com chave.
 
 ---
 
-**English.** Brazil real estate for AI agents: 2.96M property transactions from city tax records (ITBI) in 6 state capitals (São Paulo, Rio de Janeiro, Belo Horizonte, Porto Alegre, Recife, Fortaleza), by building, street and district, plus homes for sale in São Paulo from 330+ agencies, as a remote MCP server at `https://itbisp.com/mcp`. Summaries are free with no key. The paid `vendas` tool returns sale-by-sale records at US$ 0.01 each, with US$ 10 free when you get a key at https://itbisp.com/agentes. Install the plugin with the commands above or add the URL as a custom connector.
+**English.** Brazil real estate for AI agents: 2.96M property transactions from city tax records (ITBI) in 6 state capitals (São Paulo, Rio de Janeiro, Belo Horizonte, Porto Alegre, Recife, Fortaleza), by building, street and district, plus homes for sale in São Paulo from 330+ agencies, as a remote MCP server at `https://itbisp.com/mcp`. Summaries are free with no key. The paid `vendas` tool returns sale-by-sale records at US$ 0.01 each, with US$ 1 free (100 sales) when you get a key at https://itbisp.com/agentes. Install the plugin with the commands above or add the URL as a custom connector.

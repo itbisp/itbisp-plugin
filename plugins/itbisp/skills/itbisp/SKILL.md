@@ -12,7 +12,7 @@ As tools do servidor MCP `itbisp` respondem com dados de itbisp.com: 2,96 milhõ
 - Endereço com número ("quanto vale meu apê na Rua X, 123?", "por quanto o vizinho vendeu?"): `vendas_predio` com `endereco`, e `area` quando a pessoa disser o tamanho. Responda com a estimativa (valor e faixa) e o m² mediano do prédio.
 - Rua sem número: `vendas_rua`. Bairro: `vendas_bairro` (uma chamada por bairro para comparar). "Mais caros/baratos", "onde mais subiu": `ranking_bairros`.
 - Fora de São Paulo, passe `cidade` (`rio-de-janeiro`, `belo-horizonte`, `porto-alegre`, `recife`, `fortaleza`). "Quais cidades vocês cobrem?": `cobertura`.
-- Cada venda, uma a uma (data, valor, área, unidade): `vendas`, que só aparece com chave (US$ 0,01 por venda, US$ 10 grátis em https://itbisp.com/agentes).
+- Cada venda, uma a uma (data, valor, área, unidade): `vendas`, que só aparece com chave (US$ 0,01 por venda, US$ 1 grátis, 100 vendas, em https://itbisp.com/agentes).
 - Quer comprar e pede opções (só São Paulo): `buscar_imoveis` com o pedido inteiro em `q`. Trabalho ou família no pedido: `para_voce`. Detalhe de um imóvel: `ficha_imovel`. "O preço está bom?": `comparaveis_imovel`.
 
 ## Como responder
