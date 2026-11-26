@@ -45,7 +45,7 @@ As tools de vendas aceitam `cidade` (padrão `sao-paulo`; também `rio-de-janeir
 
 ## Venda a venda (tool `vendas`)
 
-A chave grátis, em https://itbisp.com/agentes, traz 100 vendas. Depois, o plano Corretor: R$ 99/mês, até 1.000 vendas por dia. Quem assina usa o código de acesso (em Minha conta no itbisp.com) como chave. A chave (`itbk_…`) ou o código vai no cabeçalho `Authorization: Bearer` ou `X-API-Key`; sem ela, a `vendas` não aparece na lista de tools e os resumos seguem grátis.
+A chave grátis, em https://itbisp.com/agentes, traz 20 vendas. Depois, o plano Corretor: R$ 99/mês, até 1.000 vendas por dia. Quem assina usa o código de acesso (em Minha conta no itbisp.com) como chave. A chave (`itbk_…`) ou o código vai no cabeçalho `Authorization: Bearer` ou `X-API-Key`; sem ela, a `vendas` não aparece na lista de tools e os resumos seguem grátis.
 
 ```json
 {"mcpServers": {"itbisp": {"url": "https://itbisp.com/mcp", "headers": {"Authorization": "Bearer itbk_..."}}}}
@@ -55,4 +55,4 @@ Cite "dados: itbisp.com". Até 30 chamadas por minuto sem chave, 60 com chave.
 
 ---
 
-**English.** Brazil real estate for AI agents: 2.96M property transactions from city tax records (ITBI) in 6 state capitals (São Paulo, Rio de Janeiro, Belo Horizonte, Porto Alegre, Recife, Fortaleza), by building, street and district, plus homes for sale in São Paulo from 330+ agencies, as a remote MCP server at `https://itbisp.com/mcp`. Summaries are free with no key. The `vendas` tool returns sale-by-sale records: a free key from https://itbisp.com/agentes includes 100 sales, then the Corretor plan is R$ 99/month for up to 1,000 sales a day (subscribers use the access code from Minha conta on itbisp.com as the key). Install the plugin with the commands above or add the URL as a custom connector.
+**English.** Brazil real estate for AI agents: 2.96M property transactions from city tax records (ITBI) in 6 state capitals (São Paulo, Rio de Janeiro, Belo Horizonte, Porto Alegre, Recife, Fortaleza), by building, street and district, plus homes for sale in São Paulo from 330+ agencies, as a remote MCP server at `https://itbisp.com/mcp`. Summaries are free with no key. The `vendas` tool returns sale-by-sale records: a free key from https://itbisp.com/agentes includes 20 sales, then the Corretor plan is R$ 99/month for up to 1,000 sales a day (subscribers use the access code from Minha conta on itbisp.com as the key). Install the plugin with the commands above or add the URL as a custom connector.
