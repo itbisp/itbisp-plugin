@@ -14,7 +14,7 @@
   "interface": {
     "displayName": "ITBI SP",
     "shortDescription": "Valor real dos imóveis em 6 capitais",
-    "longDescription": "O valor real dos imóveis em São Paulo, Rio de Janeiro, Belo Horizonte, Porto Alegre, Recife e Fortaleza: 2,96 milhões de transações registradas no ITBI das Prefeituras, por prédio, rua e bairro, com estimativa de quanto vale um imóvel no endereço. Em São Paulo, também busca imóveis à venda em anúncios de 330+ imobiliárias, cada imóvel uma vez só. Resumos grátis e sem login; venda a venda com chave (tool vendas, US$ 0,01 por venda, US$ 1 grátis, 100 vendas, em itbisp.com/agentes).",
+    "longDescription": "O valor real dos imóveis em São Paulo, Rio de Janeiro, Belo Horizonte, Porto Alegre, Recife e Fortaleza: 2,96 milhões de transações registradas no ITBI das Prefeituras, por prédio, rua e bairro, com estimativa de quanto vale um imóvel no endereço. Em São Paulo, também busca imóveis à venda em anúncios de 330+ imobiliárias, cada imóvel uma vez só. Resumos grátis e sem login; venda a venda com chave (tool vendas): a chave grátis em itbisp.com/agentes traz 100 vendas; depois, plano Corretor, R$ 99/mês, até 1.000 vendas por dia.",
     "developerName": "ITBI SP",
     "category": "Research",
     "capabilities": [
